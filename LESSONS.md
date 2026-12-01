@@ -10,3 +10,4 @@
 - Prep used range(1996, 2026), which stops at 2025; user wants 1996-2026 → range end is exclusive, use range(1996, 2027) and check years in the data.
 - User dislikes graphs that pool all years (graphs 1, 7-10) → compare snapshot years 1996, 2006, 2016, 2026, one panel per year side by side.
 - Regression columns (1)-(3) had different N because controls (industry) have missing values → use one common sample (dropna on all controls) for every model.
+- User wants no overlapping labels (e.g. 100-499 and 500+ line-end labels in graph 2) → space line-end labels apart (label_ends) and keep notes like 'survey change' off the data; check rendered PNGs with close values.

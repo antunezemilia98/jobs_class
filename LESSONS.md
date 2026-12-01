@@ -13,3 +13,4 @@
 - User wants no overlapping labels (e.g. 100-499 and 500+ line-end labels in graph 2) → space line-end labels apart (label_ends) and keep notes like 'survey change' off the data; check rendered PNGs with close values.
 - User wants the sample-composition graph (workers by firm size) first → graph order: 1 composition, 2 snapshot, 3-5 trends, 6 gap, 7-10 by group, 11-12 regressions.
 - Heatmaps 7-8: user found single-hue blues hard to tell apart → use stepped red-yellow-blue (RdYlBu, 10% bands), text color by cell brightness; Construction goes right below Mining in graph 8.
+- User wants prime working age 24-64 (stated as '24 and 64'; usual definition is 25-54) → filter in graphs notebook via AGE_MIN/AGE_MAX = 24, 64 right after loading.
